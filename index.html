@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PocketBill privacy policy</title>
+<meta name="claude:search" content="Privacy policy for PocketBill, an offline GST billing app for Android. It explains that all business, customer and invoice data stays on the phone, that the app has no internet access, ads or analytics, and when data leaves the phone only because the user shares, prints, backs up or opens the GST portal. A plain legal document with a short summary table and a diagram of where data goes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<style>
+/* VOICE formal document: a well-set policy, black on white, conclusion first
+   IDEA the app's own data sheet: what stays on the phone, and the few doors you open yourself
+   PICTURE a phone panel holding the data, with three labelled exits that only open when you tap
+   COLOUR white ground, near-black ink, the app's clay accent for links and the exits
+   TYPE Source Serif 4 headings (the app uses serif titles) + Inter text
+   LAYOUT title and summary, then the diagram full width; stacked on phones */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#161514);--ink:light-dark(#1f1e1d,#ecebe6);--muted:light-dark(#5e5d59,#b5b2a9);--line:light-dark(#e4e1da,#3a3936);--panel:light-dark(#f6f4ef,#201f1d);--accent:light-dark(#a54a29,#e7926f);--accent-soft:light-dark(#f6e3da,#3d2a22)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+.wrap{max-width:860px;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,16px) 48px}
+h1,h2{font-family:"Source Serif 4",Georgia,"Times New Roman",serif;font-weight:600;letter-spacing:-.01em;line-height:1.15;margin:0}
+h1{font-size:clamp(32px,5vw,46px);text-wrap:balance}
+h2{font-size:22px;margin:40px 0 10px}
+p,li{max-width:68ch}
+p{margin:0 0 12px}
+ul{margin:0 0 12px;padding-left:22px}
+li{margin-bottom:6px}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:2px}
+.meta{color:var(--muted);margin:10px 0 22px}
+.lead{font-size:18px;line-height:1.55;margin-bottom:26px}
+.flow{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:18px;align-items:stretch;margin:8px 0 10px}
+.phone{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:20px 22px}
+.phone h3,.exits h3{font-size:15px;margin:0 0 10px}
+.phone ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.phone li{display:flex;gap:10px;align-items:baseline;margin:0}
+.phone li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--ink);opacity:.55;transform:translateY(-1px)}
+.exits{display:grid;gap:10px;align-content:start}
+.exit{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:start;border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:var(--bg)}
+.exit b{display:block;font-weight:600}
+.exit span{color:var(--muted);font-size:14px}
+.tap{flex:none;font-size:13px;font-weight:600;color:var(--accent);background:var(--accent-soft);border-radius:999px;padding:2px 10px;white-space:nowrap;margin-top:2px}
+.note{color:var(--muted);font-size:14px;margin-top:6px}
+.scroll{overflow-x:auto;margin:6px 0 4px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;width:42%}
+td{color:var(--ink)}
+.toc{display:flex;flex-wrap:wrap;gap:6px 16px;margin:28px 0 0;padding:14px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:15px}
+.contact{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-top:8px}
+.contact p{margin:0 0 4px}
+code{font-size:.92em;overflow-wrap:anywhere}
+footer{color:var(--muted);font-size:14px;margin-top:40px;padding-top:16px;border-top:1px solid var(--line)}
+@media(max-width:640px){.flow{grid-template-columns:minmax(0,1fr)}.lead{font-size:17px}th{width:46%}th,td{padding:9px 6px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <h1>PocketBill privacy policy</h1>
+  <p class="meta">Effective 11 December 2026 · App: PocketBill (Android, <code>com.manojraibagi.pocketbill</code>) · Developer: Manoj Raibagi</p>
+
+  <p class="lead">PocketBill keeps everything you enter on your phone. The app has no internet access, no account, no ads and no analytics, so we never receive, collect or sell your data. Information leaves your phone only when you choose to share, print, back up or open the GST portal.</p>
+
+  <section class="flow" aria-label="Where your data goes">
+    <div class="phone">
+      <h3>Stays on your phone</h3>
+      <ul>
+        <li>Your business profile, GSTIN, logo and signature</li>
+        <li>Bank account and UPI details for invoices</li>
+        <li>Customers and suppliers (parties) and their addresses</li>
+        <li>Items, prices, HSN codes and stock</li>
+        <li>Invoices, payments, custom invoice fields and reports</li>
+        <li>App settings</li>
+      </ul>
+    </div>
+    <div class="exits">
+      <h3>Leaves only when you tap</h3>
+      <div class="exit"><span class="tap">Share or print</span><div><b>An invoice PDF or report</b><span>Sent to the app or printer you pick.</span></div></div>
+      <div class="exit"><span class="tap">Back up or export</span><div><b>A backup or CSV file</b><span>Saved to the folder or drive you pick.</span></div></div>
+      <div class="exit"><span class="tap">Check on GST portal</span><div><b>A GSTIN you entered</b><span>Copied for you to paste into the government site in your browser.</span></div></div>
+    </div>
+  </section>
+  <p class="note">Android's own phone backup can also include app data if you have switched it on. See <a href="#backups">Backups</a>.</p>
+
+  <nav class="toc" aria-label="Sections">
+    <a href="#summary">Summary</a><a href="#data">Data you enter</a><a href="#permissions">Permissions</a><a href="#sharing">Sharing</a><a href="#backups">Backups</a><a href="#retention">Keeping and deleting data</a><a href="#security">Security</a><a href="#children">Children</a><a href="#changes">Changes</a><a href="#contact">Contact</a>
+  </nav>
+
+  <h2 id="summary">Summary</h2>
+  <div class="scroll">
+    <table>
+      <tbody>
+        <tr><th scope="row">Personal data collected by us</th><td>None</td></tr>
+        <tr><th scope="row">Data shared with third parties by us</th><td>None. Data is only sent where you send it.</td></tr>
+        <tr><th scope="row">Internet permission</th><td>Not requested. The app cannot connect to the internet.</td></tr>
+        <tr><th scope="row">Account or sign-in</th><td>Not needed</td></tr>
+        <tr><th scope="row">Ads, analytics, crash reporting, tracking</th><td>None</td></tr>
+        <tr><th scope="row">Where your data is stored</th><td>In the app's private storage on your phone</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="data">Data you enter</h2>
+  <p>To create GST invoices you enter information about your business and the people you sell to. This can include names, addresses, GSTIN and PAN numbers, phone numbers, email addresses, bank account and UPI details, item and price lists, invoice amounts and payment records. You can also add a logo and signature image, which you choose with Android's photo picker; PocketBill gets only the image you pick and keeps its own copy.</p>
+  <p>All of this is saved in PocketBill's private storage on your phone. Other apps cannot read it, and it is never sent to us or to any server.</p>
+
+  <h2 id="permissions">Permissions</h2>
+  <ul>
+    <li><b>Biometric (fingerprint or face unlock).</b> This is used only if you turn on App lock in Settings, so the app asks for your fingerprint, face or screen lock when it opens. Android checks this itself; PocketBill never receives your fingerprint or face data.</li>
+  </ul>
+  <p>PocketBill does not request internet, location, contacts, camera, microphone, phone or storage permissions.</p>
+
+  <h2 id="sharing">Sharing you choose</h2>
+  <ul>
+    <li><b>Sharing and printing.</b> When you tap Share, Android's share sheet opens and you choose the app, for example WhatsApp, Gmail or Drive. When you tap Print, Android's print service handles the PDF. Once shared, the file is handled under that app's or service's own privacy policy.</li>
+    <li><b>Export and backup files.</b> When you back up, export CSV or turn on the weekly automatic backup, you choose the folder or cloud drive with Android's file picker. The file is saved only there.</li>
+    <li><b>Check on GST portal.</b> This button copies the GSTIN on screen to your clipboard and opens the government GST portal (services.gst.gov.in) in your browser. PocketBill sends nothing itself. Whatever you type on the portal is handled under that site's own policy.</li>
+  </ul>
+
+  <h2 id="backups">Backups</h2>
+  <p>Backup files you create with PocketBill contain all your app data and are saved where you choose. Keep them somewhere safe; anyone with the file can restore it into PocketBill.</p>
+  <p>Separately, Android's built-in backup and device-to-device transfer can include PocketBill's data, if you have switched backup on in your phone's settings. Android stores that backup in your Google account, under Google's privacy policy; we have no access to it. You can turn it off in your phone's Settings, under Google or System, then Backup.</p>
+
+  <h2 id="retention">Keeping and deleting data</h2>
+  <p>Your data stays on your phone until you delete it. You can delete individual invoices, parties and items in the app, or remove everything by clearing PocketBill's storage in Android Settings or uninstalling the app. Backup and export files you saved elsewhere are not removed automatically; delete them yourself if you no longer need them. Because we hold no copy of your data, we cannot recover it for you or delete it on your behalf.</p>
+
+  <h2 id="security">Security</h2>
+  <p>Your data is kept in the app's private storage, which Android protects from other apps. For extra protection, turn on App lock in PocketBill and use a screen lock on your phone. Treat shared invoices and backup files with care, as they contain your business and customer details.</p>
+
+  <h2 id="children">Children</h2>
+  <p>PocketBill is a billing tool for businesses and is not intended for children. We do not knowingly collect any information from children, and the app collects no personal data from anyone.</p>
+
+  <h2 id="changes">Changes to this policy</h2>
+  <p>If PocketBill changes how it handles data, for example by adding a feature that uses the internet, we will update this page and its effective date before that version is released, and describe the change in the app's release notes.</p>
+
+  <h2 id="contact">Contact</h2>
+  <div class="contact">
+    <p>Questions about privacy in PocketBill:</p>
+    <p><b>Manoj Raibagi</b>, developer of PocketBill</p>
+    <p>Email: <a href="mailto:manojraibagi4@gmail.com">manojraibagi4@gmail.com</a> (manojraibagi4@gmail.com)</p>
+  </div>
+
+  <footer>PocketBill privacy policy · Effective 11 December 2026</footer>
+</main>
+</body>
+</html>
